@@ -1,20 +1,26 @@
-#table1,
-th,
-td {
-  border: 1px solid black;
-  border-collapse: collapse;
+* {
+  padding: 0;
+  margin: 0;
 }
 
-#table2,
-th,
-td {
-  border: 1px solid black;
-  border-collapse: collapse;
+.main {
+  background-image: url("assests/images/bg.jpg");
+  height: 80vh;
+}
+
+.main .box {
+  height: 100vh;
+  opacity: 0.5;
+  width: 100%;
+  position: absolute;
+  top: 0%;
+  /*element is positioned freely,not in the normal document flow.*/
+  background-color: black;
+
 
 
 }
 
-th,
-td {
-  background-color: #96D4D4;
+.main .box .netflix.nav {
+  text-emphasis-color: red;
 }
