@@ -21,6 +21,29 @@
 
 }
 
-.main .box .netflix.nav {
-  text-emphasis-color: red;
+nav {
+  max-width: 60vw;
+  margin: auto;
+  height: 62px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+}
+
+nav-img {
+  color: red;
+  width: 114px;
+  position: relative;
+  z-index: 10;
+}
+
+.hero {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  color: white;
+  position: relative;
 }
